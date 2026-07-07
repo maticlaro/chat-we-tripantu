@@ -1,0 +1,12 @@
+{
+  "name": "chat-wtp",
+  "private": true,
+  "scripts": {
+    "dev:backend": "npm run dev --prefix backend",
+    "build:backend": "npm run build --prefix backend",
+    "build:widget": "npm run build --prefix wordpress/widget && cp wordpress/widget/dist/chat-widget.js wordpress/plugin/assets/",
+    "build": "npm run build:backend && npm run build:widget",
+    "install:all": "npm install --prefix backend && npm install --prefix wordpress/widget",
+    "demo": "npx --yes serve . -p 5173 --cors"
+  }
+}

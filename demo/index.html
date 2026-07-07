@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat WTP — Demo</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 640px;
+      margin: 48px auto;
+      padding: 0 24px;
+      color: #111;
+    }
+    h1 { font-size: 1.5rem; }
+    p { color: #555; line-height: 1.6; }
+    code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Chat WTP — Demo local</h1>
+  <p>
+    Haz clic en el botón <strong>💬</strong> (abajo a la derecha) para abrir el chat.
+    La pestaña <strong>FAQ</strong> funciona sin Ollama. El <strong>Asistente IA</strong> requiere Ollama corriendo.
+  </p>
+  <p>API: <code id="api-url">http://localhost:3001</code></p>
+
+  <script>
+    window.chatWtpConfig = { apiUrl: "http://localhost:3001" };
+  </script>
+  <script src="/wordpress/plugin/assets/chat-widget.js"></script>
+</body>
+</html>

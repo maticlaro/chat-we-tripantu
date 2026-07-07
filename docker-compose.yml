@@ -1,0 +1,12 @@
+# Fase 2: descomenta para habilitar LanceDB con RAG
+#
+# services:
+#   lancedb:
+#     image: ghcr.io/lancedb/lancedb:latest
+#     ports:
+#       - "8080:8080"
+#     volumes:
+#       - lancedb_data:/data
+#
+# volumes:
+#   lancedb_data:

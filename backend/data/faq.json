@@ -1,0 +1,22 @@
+[
+  {
+    "id": "horario",
+    "question": "¿Cuál es el horario de atención?",
+    "answer": "Atendemos de lunes a viernes, de 9:00 a 18:00 hs."
+  },
+  {
+    "id": "envio",
+    "question": "¿Cuánto tarda el envío?",
+    "answer": "Los envíos estándar demoran entre 3 y 5 días hábiles dentro del país."
+  },
+  {
+    "id": "devolucion",
+    "question": "¿Puedo devolver un producto?",
+    "answer": "Sí, aceptamos devoluciones dentro de los 30 días posteriores a la compra, siempre que el producto esté en perfectas condiciones."
+  },
+  {
+    "id": "contacto",
+    "question": "¿Cómo puedo contactarlos?",
+    "answer": "Puedes escribirnos a soporte@ejemplo.com o usar este chat para consultas generales."
+  }
+]
